@@ -1,0 +1,465 @@
+```html id="prod-site-v1"
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>RIC-STROY LTD | Ремонт и изготовление промышленного оборудования</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#0f1115;
+    color:#ffffff;
+    line-height:1.6;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    background:rgba(15,17,21,0.95);
+    padding:20px 0;
+    z-index:1000;
+    border-bottom:1px solid rgba(255,255,255,0.08);
+}
+
+.header-content{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#ff8c00;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#ff8c00;
+}
+
+.hero{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)),
+    url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=1600')
+    center/cover;
+    
+    display:flex;
+    align-items:center;
+}
+
+.hero-content{
+    max-width:750px;
+}
+
+.hero h1{
+    font-size:58px;
+    line-height:1.2;
+    margin-bottom:25px;
+}
+
+.hero p{
+    font-size:22px;
+    color:#d0d0d0;
+    margin-bottom:40px;
+}
+
+.buttons{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.btn{
+    padding:16px 35px;
+    text-decoration:none;
+    border-radius:6px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn-orange{
+    background:#ff8c00;
+    color:white;
+}
+
+.btn-orange:hover{
+    background:#ff7300;
+}
+
+.btn-outline{
+    border:2px solid white;
+    color:white;
+}
+
+.btn-outline:hover{
+    background:white;
+    color:black;
+}
+
+section{
+    padding:100px 0;
+}
+
+.section-title{
+    text-align:center;
+    font-size:42px;
+    margin-bottom:60px;
+}
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#1b1e24;
+    padding:35px;
+    border-radius:10px;
+    transition:0.3s;
+    border:1px solid rgba(255,255,255,0.05);
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    border-color:#ff8c00;
+}
+
+.card h3{
+    margin-bottom:15px;
+    color:#ff8c00;
+}
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.stat-box{
+    background:#ff8c00;
+    color:white;
+    text-align:center;
+    padding:45px 20px;
+    border-radius:10px;
+}
+
+.stat-box h2{
+    font-size:48px;
+    margin-bottom:10px;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:20px;
+}
+
+.gallery img{
+    width:100%;
+    height:260px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.cta{
+    background:
+    linear-gradient(rgba(0,0,0,0.8),rgba(0,0,0,0.8)),
+    url('https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=1600')
+    center/cover;
+    
+    text-align:center;
+}
+
+.cta h2{
+    font-size:48px;
+    margin-bottom:25px;
+}
+
+.cta p{
+    font-size:22px;
+    color:#cccccc;
+    margin-bottom:40px;
+}
+
+.contact-box{
+    background:#1b1e24;
+    padding:50px;
+    border-radius:10px;
+    text-align:center;
+}
+
+.contact-box p{
+    font-size:22px;
+    margin-bottom:18px;
+}
+
+footer{
+    background:#090a0d;
+    text-align:center;
+    padding:30px;
+    color:#888;
+}
+
+@media(max-width:768px){
+
+    .hero h1{
+        font-size:38px;
+    }
+
+    .hero p{
+        font-size:18px;
+    }
+
+    nav{
+        display:none;
+    }
+
+    .section-title{
+        font-size:32px;
+    }
+
+    .cta h2{
+        font-size:34px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="container header-content">
+
+        <div class="logo">"РИК-Строй LTD"</div>
+
+        <nav>
+            <a href="#services">Услуги</a>
+            <a href="#advantages">Преимущества</a>
+            <a href="#gallery">Работы</a>
+            <a href="#contact">Контакты</a>
+        </nav>
+
+    </div>
+</header>
+
+<section class="hero">
+
+    <div class="container">
+
+        <div class="hero-content">
+
+            <h1>
+                Ремонт и изготовление промышленного оборудования
+            </h1>
+
+            <p>
+                Металлообработка, наплавка баббита,поставка запорной арматуры из нержавеющей стали,
+                поставка насосного оборудования, изготовление деталей
+                по чертежам и восстановление узлов.
+            </p>
+
+            <div class="buttons">
+
+                <a href="https://wa.me/77083555826" class="btn btn-orange">
+                    Отправить заявку
+                </a>
+
+                <a href="#contact" class="btn btn-outline">
+                    Получить консультацию
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="services">
+
+    <div class="container">
+
+        <h2 class="section-title">Наши услуги</h2>
+
+        <div class="services">
+
+            <div class="card">
+                <h3>Металлообработка</h3>
+                <p>
+                    Токарные, фрезерные и восстановительные работы.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Наплавка баббита</h3>
+                <p>
+                    Восстановление подшипников и промышленного оборудования.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Изготовление деталей</h3>
+                <p>
+                    Производство по чертежам и образцам заказчика.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Насосы</h3>
+                <p>
+                    Поставка промышленного насосного оборудования.
+                </p>
+            </div>
+
+                    <div class="card">
+                <h3>Литейные работы</h3>
+                <p>
+                    Выполнение литейных и восстановительных работ.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="advantages">
+
+    <div class="container">
+
+        <h2 class="section-title">Почему выбирают нас</h2>
+
+        <div class="stats">
+
+            <div class="stat-box">
+                <h2>24/7</h2>
+                <p>Оперативная связь и сопровождение</p>
+            </div>
+
+            <div class="stat-box">
+                <h2>100%</h2>
+                <p>Работа по чертежам и техзаданию</p>
+            </div>
+
+            <div class="stat-box">
+                <h2>7+</h2>
+                <p>Специалистов и производственное оборудование</p>
+            </div>
+
+            <div class="stat-box">
+                <h2>KZ</h2>
+                <p>Работаем по всему Казахстану</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="gallery">
+
+    <div class="container">
+
+        <h2 class="section-title">Производство и работы</h2>
+
+        <div class="gallery">
+
+            <img src="https://images.unsplash.com/photo-1565439517019-85f0baf5ae57?q=80&w=1200">
+
+            <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?q=80&w=1200">
+
+            <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=1200">
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="cta">
+
+    <div class="container">
+
+        <h2>
+            Нужен ремонт или изготовление деталей?
+        </h2>
+
+        <p>
+            Отправьте чертеж, фото или техническое задание —
+            подготовим коммерческое предложение.
+        </p>
+
+        <a href="https://wa.me/77083555826" class="btn btn-orange">
+            Отправить чертеж в WhatsApp
+        </a>
+
+    </div>
+
+</section>
+
+<section id="contact">
+
+    <div class="container">
+
+        <h2 class="section-title">Контакты</h2>
+
+        <div class="contact-box">
+
+            <p><strong>Компания:</strong> "РИК-Строй LTD"</p>
+
+            <p><strong>Телефон:</strong> +7 (708) 355-58-26</p>
+
+            <p><strong>Email:</strong> timur_bn6@mail.ru</p>
+
+            <p><strong>Город:</strong> Казахстан, г.Усть-Каменогорск,проспект Сатпаева 76/5, зд.1  </p>
+
+            <br>
+
+            <a href="https://wa.me/77083555826" class="btn btn-orange">
+                Написать в WhatsApp
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    © 2026 "РИК-Строй LTD" — Промышленное оборудование и металлообработка
+</footer>
+
+</body>
+</html>
+```
